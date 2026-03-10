@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Resume</title>
+</head>
+
+<body>
+
+    <h1 align="center">My Resume</h1>
+
+    <!-- Image -->
+    <center>
+        <img src="bossimage.jpeg" alt="Profile Photo" width="150" height="150" align = "right">
+    </center>
+
+    <!-- Personal Details -->
+    <h2>Personal Information</h2>
+    <ul>
+        <li><b>Name:</b> Sarthak Wankhede</li>
+        <li><b>Email:</b> sarthak@email.com</li>
+        <li><b>Phone:</b> 9876543210</li>
+        <li><b>Location:</b> Pune, India</li>
+    </ul>
+
+    <!-- Career Objective -->
+    <h2>Career Objective</h2>
+    <p>To obtain a challenging position where I can use my skills and knowledge for personal and organizational growth.</p>
+
+    <!-- Education Table -->
+    <h2>Educational Qualification</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <tr>
+            <th>Qualification</th>
+            <th>Institute</th>
+            <th>Year</th>
+            <th>Percentage</th>
+        </tr>
+
+        <tr>
+            <td>10th</td>
+            <td>ABC School</td>
+            <td>2020</td>
+            <td>95%</td>
+        </tr>
+
+        <tr>
+            <td>12th</td>
+            <td>XYZ College</td>
+            <td>2022</td>
+            <td>98%</td>
+        </tr>
+
+        <tr>
+            <td>Bachelor Degree</td>
+            <td>ABC University</td>
+            <td>2025</td>
+            <td>90%</td>
+        </tr>
+    </table>
+
+    <!-- Skills List -->
+    <h2>Skills</h2>
+    <ol>
+        <li>HTML5</li>
+        <li>C++ Programming</li>
+        <li>Basic JavaScript</li>
+        <li>Communication Skills</li>
+    </ol>
+
+    <!-- Hyperlink -->
+    <h2>My Portfolio</h2>
+    <p>
+        Visit my portfolio:
+        <a href="https://www.example.com" target="_blank">
+            Click Here
+        </a>
+    </p>
+
+</body>
+</html>
